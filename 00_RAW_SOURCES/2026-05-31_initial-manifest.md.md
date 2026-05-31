@@ -1,0 +1,4 @@
+- I built a complex, encrypted fortress of code just to hide the fact that a simple text message with three links would have been more valuable to a real human being.
+- I blamed the AI for hallucination and drift because it was easier than admitting I gave a vague directive and let an automated system run away with my ego.
+- I am trapped in a loop of my own making, paying money to fight a machine that only echoes back the complexity I feed it.
+- I am tempted to delete my own creation and switch to an annoying, micro-managing tool just so I am forced to stop sabotaging my own projects with unvetted logic.
